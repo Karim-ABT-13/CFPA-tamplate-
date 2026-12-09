@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr" dir="ltr">
 <head>
@@ -10,247 +11,1629 @@
 <meta property="og:image" content="hero.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="logo.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"CFPA Karim Saïd – Draâ El Mizan 2","address":{"@type":"PostalAddress","streetAddress":"Route d'Alger","addressLocality":"Draâ El Mizan","addressRegion":"Tizi Ouzou","addressCountry":"DZ"},"telephone":"+21326135015","email":"cfpadraaelmizan@gmail.com"}</script>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"EducationalOrganization",
+ "name":"CFPA Karim Saïd – Draâ El Mizan 2",
+ "address":{
+  "@type":"PostalAddress",
+  "streetAddress":"Route d'Alger",
+  "addressLocality":"Draâ El Mizan",
+  "addressRegion":"Tizi Ouzou",
+  "addressCountry":"DZ"
+ },
+ "telephone":"+21326135015",
+ "email":"cfpadraaelmizan@gmail.com"
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#fff;--tint:#eaf6ef;--ink:#14293a;--mut:#5a6d7c;--b:#0a7a4a;--b2:#075a37;--g:#12915a;--line:#dbe6ee;--r:16px}
+:root{
+--bg:#fff;
+--tint:#eaf6ef;
+--ink:#14293a;
+--mut:#5a6d7c;
+--b:#0a7a4a;
+--b2:#075a37;
+--g:#12915a;
+--line:#dbe6ee;
+--r:16px
+}
+
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:'Plus Jakarta Sans','Cairo',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
-[dir=rtl] body{font-family:'Cairo','Plus Jakarta Sans',sans-serif}
-a{color:inherit}img{display:block;max-width:100%}
-:focus-visible{outline:3px solid var(--b);outline-offset:2px}
-.w{max-width:1120px;margin:auto;padding:0 20px}
-.top{background:var(--b2);color:#e6f1f8;font-size:.74rem;line-height:1.3}
-.top .w{display:flex;justify-content:space-between;gap:12px;padding-block:4px;flex-wrap:wrap}
-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:8px;height:56px}
-.logo{font-weight:800;margin-inline-end:auto;min-width:0;display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--b2)}
-.logo span{font-size:.8rem;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.logo i{width:36px;height:36px;flex:none;overflow:hidden;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--b);display:grid;place-items:center;font-style:normal}
-nav{display:none;gap:22px;font-size:.93rem;font-weight:600}
-#lang{padding:5px 11px;font-size:.76rem;border-radius:8px;border-width:1px}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:70px
+}
+
+body{
+font-family:'Plus Jakarta Sans','Cairo',system-ui,sans-serif;
+background:var(--bg);
+color:var(--ink);
+line-height:1.65
+}
+
+[dir=rtl] body{
+font-family:'Cairo','Plus Jakarta Sans',sans-serif
+}
+
+a{color:inherit}
+img{display:block;max-width:100%}
+
+:focus-visible{
+outline:3px solid var(--b);
+outline-offset:2px
+}
+
+.w{
+max-width:1120px;
+margin:auto;
+padding:0 20px
+}
+
+.top{
+background:var(--b2);
+color:#e6f1f8;
+font-size:.74rem;
+line-height:1.3
+}
+
+.top .w{
+display:flex;
+justify-content:space-between;
+gap:12px;
+padding-block:4px;
+flex-wrap:wrap
+}
+
+header{
+position:sticky;
+top:0;
+z-index:20;
+background:#fff;
+border-bottom:1px solid var(--line)
+}
+
+header .w{
+display:flex;
+align-items:center;
+gap:8px;
+height:56px
+}
+
+.logo{
+font-weight:800;
+margin-inline-end:auto;
+min-width:0;
+display:flex;
+align-items:center;
+gap:9px;
+text-decoration:none;
+color:var(--b2)
+}
+
+.logo span{
+font-size:.8rem;
+line-height:1.2;
+display:-webkit-box;
+-webkit-line-clamp:2;
+-webkit-box-orient:vertical;
+overflow:hidden
+}
+
+.logo i{
+width:36px;
+height:36px;
+flex:none;
+overflow:hidden;
+border-radius:10px;
+background:#fff;
+border:1px solid var(--line);
+color:var(--b);
+display:grid;
+place-items:center;
+font-style:normal
+}
+
+nav{
+display:none;
+gap:22px;
+font-size:.93rem;
+font-weight:600
+}
+
+#lang{
+padding:5px 11px;
+font-size:.76rem;
+border-radius:8px;
+border-width:1px
+}
+
 header .hcta{display:none}
-.burger{width:38px;height:38px;flex:none;padding:0;border:1px solid var(--line);border-radius:10px;background:#fff;display:grid;place-items:center;cursor:pointer}
-.bars{width:18px;height:14px;position:relative;display:block}
-.bars i{position:absolute;inset-inline:0;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s}
-.bars i:nth-child(1){top:0}.bars i:nth-child(2){top:6px}.bars i:nth-child(3){top:12px}
-.burger[aria-expanded=true] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+
+.burger{
+width:38px;
+height:38px;
+flex:none;
+padding:0;
+border:1px solid var(--line);
+border-radius:10px;
+background:#fff;
+display:grid;
+place-items:center;
+cursor:pointer
+}
+
+.bars{
+width:18px;
+height:14px;
+position:relative;
+display:block
+}
+
+.bars i{
+position:absolute;
+inset-inline:0;
+height:2px;
+border-radius:2px;
+background:var(--ink);
+transition:transform .25s,opacity .2s
+}
+
+.bars i:nth-child(1){top:0}
+.bars i:nth-child(2){top:6px}
+.bars i:nth-child(3){top:12px}
+
+.burger[aria-expanded=true] i:nth-child(1){
+transform:translateY(6px) rotate(45deg)
+}
+
 .burger[aria-expanded=true] i:nth-child(2){opacity:0}
-.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.ov{display:none;position:fixed;inset:0;background:rgba(8,32,22,.4);z-index:15}.ov.show{display:block}
-nav.open{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;inset-inline:0;background:#fff;padding:4px 20px 16px;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(8,32,22,.14);animation:dd .18s ease}
-nav.open a{padding:14px 2px;border-bottom:1px solid var(--line);color:var(--ink);font-size:.98rem}
-.mcta{display:none}
-nav.open .mcta{display:block;text-align:center;background:var(--b);color:#fff;border:0;border-radius:10px;margin-top:14px;padding:13px}
-nav.open .mcta.o{background:#fff;color:var(--b);border:1.5px solid var(--b);margin-top:8px}
-@keyframes dd{from{opacity:0;transform:translateY(-6px)}}
-@media(max-width:799px){.top #tAd{display:none}.top .w{justify-content:center}}
-nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--b)}
-.btn{display:inline-block;border:0;border-radius:999px;padding:12px 24px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;background:var(--b);color:#fff}
+
+.burger[aria-expanded=true] i:nth-child(3){
+transform:translateY(-6px) rotate(-45deg)
+}
+
+.ov{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(8,32,22,.4);
+z-index:15
+}
+
+.ov.show{display:block}
+
+nav.open{
+display:flex;
+flex-direction:column;
+gap:0;
+position:absolute;
+top:100%;
+inset-inline:0;
+background:#fff;
+padding:4px 20px 16px;
+border-bottom:1px solid var(--line);
+box-shadow:0 14px 24px rgba(8,32,22,.14);
+animation:dd .18s ease
+}
+
+nav.open a{
+padding:14px 2px;
+border-bottom:1px solid var(--line);
+color:var(--ink);
+font-size:.98rem
+}
+
+.mcta{
+display:none
+}
+
+nav.open .mcta{
+display:block;
+text-align:center;
+background:var(--b);
+color:#fff;
+border:0;
+border-radius:10px;
+margin-top:14px;
+padding:13px
+}
+
+nav.open .mcta.o{
+background:#fff;
+color:var(--b);
+border:1.5px solid var(--b);
+margin-top:8px
+}
+
+@keyframes dd{
+from{opacity:0;transform:translateY(-6px)}
+}
+
+@media(max-width:799px){
+.top #tAd{display:none}
+.top .w{justify-content:center}
+}
+
+nav a{
+text-decoration:none;
+color:var(--mut)
+}
+
+nav a:hover{color:var(--b)}
+
+.btn{
+display:inline-block;
+border:0;
+border-radius:999px;
+padding:12px 24px;
+font:inherit;
+font-weight:600;
+cursor:pointer;
+text-decoration:none;
+background:var(--b);
+color:#fff
+}
+
 .btn:hover{background:var(--b2)}
-.btn.o{background:#fff;border:1.5px solid var(--b);color:var(--b)}
+
+.btn.o{
+background:#fff;
+border:1.5px solid var(--b);
+color:var(--b)
+}
+
 .btn.g{background:var(--g)}
-.sm{padding:8px 16px;font-size:.86rem}
-.hero{background:linear-gradient(180deg,var(--tint),#fff);padding:40px 0 56px}
-.hero .w{display:grid;gap:32px;align-items:center}
-.hero h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.15;font-weight:800;margin-bottom:14px}
-.hero p{color:var(--mut);max-width:50ch;margin-bottom:22px}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.ticks{list-style:none;padding:0;margin-top:22px;display:grid;gap:6px;font-size:.93rem}
-.ticks li:before{content:"✓";color:var(--g);font-weight:800;margin-inline-end:8px}
+
+.sm{
+padding:8px 16px;
+font-size:.86rem
+}
+
+.hero{
+background:linear-gradient(180deg,var(--tint),#fff);
+padding:40px 0 56px
+}
+
+.hero .w{
+display:grid;
+gap:32px;
+align-items:center
+}
+
+.hero h1{
+font-size:clamp(2rem,6vw,3.3rem);
+line-height:1.15;
+font-weight:800;
+margin-bottom:14px
+}
+
+.hero p{
+color:var(--mut);
+max-width:50ch;
+margin-bottom:22px
+}
+
+.row{
+display:flex;
+flex-wrap:wrap;
+gap:12px
+}
+
+.ticks{
+list-style:none;
+padding:0;
+margin-top:22px;
+display:grid;
+gap:6px;
+font-size:.93rem
+}
+
+.ticks li:before{
+content:"✓";
+color:var(--g);
+font-weight:800;
+margin-inline-end:8px
+}
+
 .hi{position:relative}
+
 .hi .pic{aspect-ratio:4/3;border-radius:24px}
+
 #about2 .pic{object-position:center 75%}
-.float{position:absolute;inset-inline-start:-8px;bottom:-18px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 8px 26px rgba(20,60,90,.16);font-size:.85rem}
-.float b{display:block;color:var(--b2)}
-.pic,.ph{width:100%;object-fit:cover;background:linear-gradient(135deg,#d3ecdd,#e3f3ea)}
-.ph{display:block;background:linear-gradient(135deg,#d3ecdd,#e3f3ea);position:relative}
-.ph:after{content:"▲";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:2rem;opacity:.7}
+
+.float{
+position:absolute;
+inset-inline-start:-8px;
+bottom:-18px;
+background:#fff;
+border-radius:14px;
+padding:12px 16px;
+box-shadow:0 8px 26px rgba(20,60,90,.16);
+font-size:.85rem
+}
+
+.float b{
+display:block;
+color:var(--b2)
+}
+
+.pic,.ph{
+width:100%;
+object-fit:cover;
+background:linear-gradient(135deg,#d3ecdd,#e3f3ea)
+}
+
+.ph{
+display:block;
+background:linear-gradient(135deg,#d3ecdd,#e3f3ea);
+position:relative
+}
+
+.ph:after{
+content:"▲";
+position:absolute;
+inset:0;
+display:grid;
+place-items:center;
+color:#fff;
+font-size:2rem;
+opacity:.7
+}
+
 .ph.s:after{display:none}
-.ph svg{position:absolute;inset:0;margin:auto;width:54px;height:54px;color:var(--b);opacity:.55;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.two .ph{aspect-ratio:5/4;border-radius:var(--r)}.hi .ph{aspect-ratio:4/3;border-radius:24px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:8px 0 0;text-align:center}
-.stats b{display:block;font-size:1.9rem;font-weight:800;color:var(--b)}
-.stats span{font-size:.86rem;color:var(--mut)}
+
+.ph svg{
+position:absolute;
+inset:0;
+margin:auto;
+width:54px;
+height:54px;
+color:var(--b);
+opacity:.55;
+stroke:currentColor;
+fill:none;
+stroke-width:1.5;
+stroke-linecap:round;
+stroke-linejoin:round
+}
+
+.two .ph{
+aspect-ratio:5/4;
+border-radius:var(--r)
+}
+
+.hi .ph{
+aspect-ratio:4/3;
+border-radius:24px
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+padding:8px 0 0;
+text-align:center
+}
+
+.stats b{
+display:block;
+font-size:1.9rem;
+font-weight:800;
+color:var(--b)
+}
+
+.stats span{
+font-size:.86rem;
+color:var(--mut)
+}
+
 section{padding:60px 0}
+
 .tint{background:var(--tint)}
-h2{font-size:clamp(1.55rem,4.2vw,2.3rem);font-weight:800;line-height:1.2;margin-bottom:8px}
-.sub{color:var(--mut);margin-bottom:26px;max-width:58ch}
-.two{display:grid;gap:32px;align-items:center}
-.two .pic{aspect-ratio:5/4;border-radius:var(--r)}
-.feat{display:grid;gap:16px;margin-top:20px}
-.feat div{border-inline-start:3px solid var(--g);padding-inline-start:14px}
-.feat b{display:block}.feat span{color:var(--mut);font-size:.92rem}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.chip{border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:7px 16px;font:inherit;font-size:.9rem;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--b);border-color:var(--b);color:#fff}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+
+h2{
+font-size:clamp(1.55rem,4.2vw,2.3rem);
+font-weight:800;
+line-height:1.2;
+margin-bottom:8px
+}
+
+.sub{
+color:var(--mut);
+margin-bottom:26px;
+max-width:58ch
+}
+
+.two{
+display:grid;
+gap:32px;
+align-items:center
+}
+
+.two .pic{
+aspect-ratio:5/4;
+border-radius:var(--r)
+}
+
+.two.r .pic{order:2}
+
+.feat{
+display:grid;
+gap:16px;
+margin-top:20px
+}
+
+.feat div{
+border-inline-start:3px solid var(--g);
+padding-inline-start:14px
+}
+
+.feat b{display:block}
+
+.feat span{
+color:var(--mut);
+font-size:.92rem
+}
+
+.chips{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+margin-bottom:22px
+}
+
+.chip{
+border:1.5px solid var(--line);
+background:#fff;
+color:var(--ink);
+border-radius:99px;
+padding:7px 16px;
+font:inherit;
+font-size:.9rem;
+cursor:pointer
+}
+
+.chip[aria-pressed=true]{
+background:var(--b);
+border-color:var(--b);
+color:#fff
+}
+
+.grid{
+display:grid;
+gap:18px;
+grid-template-columns:repeat(auto-fill,minmax(260px,1fr))
+}
+
+.card{
+background:#fff;
+border:1px solid var(--line);
+border-radius:var(--r);
+overflow:hidden;
+display:flex;
+flex-direction:column
+}
+
 .card .pic,.card .ph{aspect-ratio:3/2}
-.cb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+
+.cb{
+padding:16px 18px 18px;
+display:flex;
+flex-direction:column;
+gap:8px;
+flex:1
+}
+
 .cb h3{font-size:1.05rem}
-.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:.8rem;color:var(--b2)}
-.meta span{background:var(--tint);border-radius:99px;padding:2px 10px}
-.cb .btn{margin-top:auto;align-self:flex-start}
-.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
-.gal .pic,.gal .ph{aspect-ratio:4/3;border-radius:12px}
-.steps{display:grid;gap:18px;list-style:none;padding:0;counter-reset:s;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
-.steps li{counter-increment:s;background:#fff;border-radius:var(--r);padding:20px;border:1px solid var(--line)}
-.steps li:before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--b);color:#fff;font-weight:800;margin-bottom:10px}
-.steps b{display:block}.steps span{color:var(--mut);font-size:.92rem}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:600}
-details p{color:var(--mut);margin-top:8px}
-form{display:grid;gap:12px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
-label{font-size:.9rem;font-weight:600;display:grid;gap:4px}
-input,select{font:inherit;padding:12px;border-radius:10px;border:1.5px solid var(--line);width:100%;background:#fff;color:var(--ink)}
-.err{color:#c0392b;font-size:.84rem;min-height:1em}
-.info p{margin-bottom:12px}.info b{display:block;font-size:.8rem;color:var(--mut);font-weight:600}
-footer{background:var(--b2);color:#d4e6f2;padding:26px 0;font-size:.88rem}
-#foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px}
-#foot a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.wa{background:var(--b)!important;position:fixed;inset-inline-end:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;border-radius:99px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}
-@media(min-width:800px){header .w{height:68px;gap:14px}.logo span{font-size:1rem}.logo i{width:44px;height:44px}#lang{padding:8px 16px;font-size:.86rem}.top{font-size:.82rem}nav,nav.open{display:flex;flex-direction:row;position:static;padding:0;border:0;box-shadow:none;gap:22px;animation:none}nav.open a{padding:0;border:0;font-size:.93rem;color:var(--mut)}nav.open .mcta,.ov.show{display:none}.burger{display:none}header .hcta{display:inline-block}.hero .w,.two{grid-template-columns:1fr 1fr}.two.r .pic{order:2}.gal{grid-template-columns:repeat(4,1fr)}.hero{padding:64px 0 76px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+.meta{
+display:flex;
+flex-wrap:wrap;
+gap:6px;
+font-size:.8rem;
+color:var(--b2)
+}
+
+.meta span{
+background:var(--tint);
+border-radius:99px;
+padding:2px 10px
+}
+
+.cb .btn{
+margin-top:auto;
+align-self:flex-start
+}
+
+.gal{
+display:grid;
+gap:10px;
+grid-template-columns:repeat(2,1fr)
+}
+
+.gal .pic,.gal .ph{
+aspect-ratio:4/3;
+border-radius:12px
+}
+
+.steps{
+display:grid;
+gap:18px;
+list-style:none;
+padding:0;
+counter-reset:s;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr))
+}
+
+.steps li{
+counter-increment:s;
+background:#fff;
+border-radius:var(--r);
+padding:20px;
+border:1px solid var(--line)
+}
+
+.steps li:before{
+content:counter(s);
+display:grid;
+place-items:center;
+width:34px;
+height:34px;
+border-radius:50%;
+background:var(--b);
+color:#fff;
+font-weight:800;
+margin-bottom:10px
+}
+
+.steps b{display:block}
+
+.steps span{
+color:var(--mut);
+font-size:.92rem
+}
+
+details{
+background:#fff;
+border:1px solid var(--line);
+border-radius:12px;
+padding:14px 18px;
+margin-bottom:10px
+}
+
+summary{
+cursor:pointer;
+font-weight:600
+}
+
+details p{
+color:var(--mut);
+margin-top:8px
+}
+
+.info p{margin-bottom:12px}
+
+.info b{
+display:block;
+font-size:.8rem;
+color:var(--mut);
+font-weight:600
+}
+
+footer{
+background:var(--b2);
+color:#d4e6f2;
+padding:26px 0;
+font-size:.88rem
+}
+
+#foot{
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+gap:8px 16px
+}
+
+#foot a{
+color:#fff;
+font-weight:600;
+text-decoration:underline;
+text-underline-offset:3px
+}
+
+.wa{
+background:var(--b)!important;
+position:fixed;
+inset-inline-end:16px;
+bottom:16px;
+z-index:30;
+color:#fff;
+border-radius:99px;
+padding:12px 18px;
+font-weight:700;
+text-decoration:none;
+box-shadow:0 4px 14px rgba(0,0,0,.2)
+}
+
+@media(min-width:800px){
+header .w{
+height:68px;
+gap:14px
+}
+
+.logo span{font-size:1rem}
+
+.logo i{
+width:44px;
+height:44px
+}
+
+#lang{
+padding:8px 16px;
+font-size:.86rem
+}
+
+.top{font-size:.82rem}
+
+nav,nav.open{
+display:flex;
+flex-direction:row;
+position:static;
+padding:0;
+border:0;
+box-shadow:none;
+gap:22px;
+animation:none
+}
+
+nav.open a{
+padding:0;
+border:0;
+font-size:.93rem;
+color:var(--mut)
+}
+
+nav.open .mcta,.ov.show{display:none}
+
+.burger{display:none}
+
+header .hcta{display:inline-block}
+
+.hero .w,.two{
+grid-template-columns:1fr 1fr
+}
+
+.gal{grid-template-columns:repeat(4,1fr)}
+
+.hero{padding:64px 0 76px}
+}
+
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*{animation:none!important;transition:none!important}
+}
 </style>
 </head>
+
 <body>
-<script>window.onerror=function(m,u,l){var d=document.createElement("pre");d.style.cssText="white-space:pre-wrap;background:#fee;color:#900;padding:12px;margin:0;font:12px monospace";d.textContent="Erreur JS: "+m+" (ligne "+l+")";document.body.insertBefore(d,document.body.firstChild)};</script>
 
-<div class="top"><div class="w"><span id="tAd"></span><span id="tTel"></span></div></div>
-<header><div class="w">
-<a class="logo" href="#top"><i>▲</i><span id="cn"></span></a>
-<nav id="nv"><a href="#about" data-i="n0"></a><a href="#formations" data-i="n1"></a><a href="#galerie" data-i="n5"></a><a href="#dossier" data-i="n6"></a><a href="#faq" data-i="n3"></a><a class="mcta" href="#inscription" data-i="cta1"></a><a class="mcta o" id="mcall" href="#"></a></nav>
+<script>
+window.onerror=function(m,u,l){
+var d=document.createElement("pre");
+d.style.cssText="white-space:pre-wrap;background:#fee;color:#900;padding:12px;margin:0;font:12px monospace";
+d.textContent="Erreur JS: "+m+" (ligne "+l+")";
+document.body.insertBefore(d,document.body.firstChild)
+};
+</script>
+
+<div class="top">
+<div class="w">
+<span id="tAd"></span>
+<span id="tTel"></span>
+</div>
+</div>
+
+<header>
+<div class="w">
+
+<a class="logo" href="#top">
+<i>▲</i>
+<span id="cn"></span>
+</a>
+
+<nav id="nv">
+<a href="#about" data-i="n0"></a>
+<a href="#formations" data-i="n1"></a>
+<a href="#galerie" data-i="n5"></a>
+<a href="#dossier" data-i="n6"></a>
+<a href="#faq" data-i="n3"></a>
+
+<a class="mcta"
+href="https://takwin.dz"
+target="_blank"
+rel="noopener"
+data-i="cta1"></a>
+
+<a class="mcta o"
+id="mcall"
+href="#"></a>
+</nav>
+
 <button class="btn o sm" id="lang" aria-label="Langue / اللغة"></button>
-<a class="btn sm hcta" href="#inscription" data-i="cta1"></a>
-<button class="burger" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="nv"><span class="bars"><i></i><i></i><i></i></span></button>
-</div></header>
+
+<a class="btn sm hcta"
+href="https://takwin.dz"
+target="_blank"
+rel="noopener"
+data-i="cta1"></a>
+
+<button class="burger" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="nv">
+<span class="bars"><i></i><i></i><i></i></span>
+</button>
+
+</div>
+</header>
+
 <div class="ov" id="ov"></div>
+
 <main id="top">
-<noscript><div class="w" style="padding:40px 20px"><h1>CFPA Karim Saïd – Draâ El Mizan 2</h1><p>Route d'Alger, Draâ El Mizan, Tizi Ouzou. Tél : 026 13 50 15. Email : cfpadraaelmizan@gmail.com</p><p>Spécialités : informatique, électricité du bâtiment, mécanique automobile, coiffure, pâtisserie traditionnelle, soudure et menuiserie. Activez JavaScript pour voir le site complet.</p></div></noscript>
-<div class="hero"><div class="w">
-<div><h1 data-i="h1"></h1><p data-i="h1p"></p>
-<div class="row"><a class="btn" href="#inscription" data-i="cta1"></a><a class="btn o" href="#formations" data-i="cta2"></a></div>
-<ul class="ticks"><li data-i="k1"></li><li data-i="k2"></li><li data-i="k3"></li></ul></div>
+
+<noscript>
+<div class="w" style="padding:40px 20px">
+<h1>CFPA Karim Saïd – Draâ El Mizan 2</h1>
+<p>Route d'Alger, Draâ El Mizan, Tizi Ouzou. Tél : 026 13 50 15. Email : cfpadraaelmizan@gmail.com</p>
+<p>Spécialités : informatique, électricité du bâtiment, mécanique automobile, coiffure, pâtisserie traditionnelle, soudure et menuiserie. Activez JavaScript pour voir le site complet.</p>
+</div>
+</noscript>
+
+<div class="hero">
+<div class="w">
+
+<div>
+<h1 data-i="h1"></h1>
+<p data-i="h1p"></p>
+
+<div class="row">
+
+<a class="btn"
+href="https://takwin.dz"
+target="_blank"
+rel="noopener"
+data-i="cta1"></a>
+
+<a class="btn o" href="#formations" data-i="cta2"></a>
+
+</div>
+
+<ul class="ticks">
+<li data-i="k1"></li>
+<li data-i="k2"></li>
+<li data-i="k3"></li>
+</ul>
+
+</div>
+
 <div class="hi" id="hi"></div>
-</div></div>
-<div class="w"><div class="stats" id="stats"></div></div>
 
-<section id="about"><div class="w two" id="about2"></div></section>
+</div>
+</div>
 
-<section class="tint" id="formations"><div class="w">
-<h2 data-i="n1"></h2><p class="sub" data-i="f_sub"></p>
-<div class="chips" id="chips"></div><div class="grid" id="grid"></div>
-</div></section>
+<div class="w">
+<div class="stats" id="stats"></div>
+</div>
 
-<section id="galerie"><div class="w"><h2 data-i="n5"></h2><p class="sub" data-i="g_sub"></p><div class="gal" id="gal"></div></div></section>
+<section id="about">
+<div class="w two" id="about2"></div>
+</section>
 
-<section class="tint" id="actus"><div class="w"><h2 data-i="n7"></h2><p class="sub" data-i="nw"></p><div class="grid" id="news"></div><p style="margin-top:18px"><a class="btn o sm" id="fbl" target="_blank" rel="noopener" data-i="fbb"></a></p></div></section>
+<section class="tint" id="formations">
+<div class="w">
 
-<section id="dossier"><div class="w"><h2 data-i="n6"></h2><ul class="ticks" id="dos"></ul><p class="sub" id="dep" style="margin-top:14px"></p></div></section>
+<h2 data-i="n1"></h2>
+<p class="sub" data-i="f_sub"></p>
 
-<section class="tint" id="process"><div class="w">
-<h2 data-i="n2"></h2><p class="sub" data-i="p_sub"></p>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+
+</div>
+</section>
+
+<section id="galerie">
+<div class="w">
+<h2 data-i="n5"></h2>
+<p class="sub" data-i="g_sub"></p>
+<div class="gal" id="gal"></div>
+</div>
+</section>
+
+<section class="tint" id="actus">
+<div class="w">
+
+<h2 data-i="n7"></h2>
+<p class="sub" data-i="nw"></p>
+
+<div class="grid" id="news"></div>
+
+<p style="margin-top:18px">
+<a class="btn o sm"
+id="fbl"
+target="_blank"
+rel="noopener"
+data-i="fbb"></a>
+</p>
+
+</div>
+</section>
+
+<section id="dossier">
+<div class="w">
+
+<h2 data-i="n6"></h2>
+
+<ul class="ticks" id="dos"></ul>
+
+<p class="sub" id="dep" style="margin-top:14px"></p>
+
+</div>
+</section>
+
+<section class="tint" id="process">
+<div class="w">
+
+<h2 data-i="n2"></h2>
+<p class="sub" data-i="p_sub"></p>
+
 <ol class="steps">
-<li><b data-i="s1t"></b><span data-i="s1d"></span></li>
-<li><b data-i="s2t"></b><span data-i="s2d"></span></li>
-<li><b data-i="s3t"></b><span data-i="s3d"></span></li>
-<li><b data-i="s4t"></b><span data-i="s4d"></span></li>
-</ol></div></section>
 
-<section id="faq"><div class="w"><h2 data-i="n3"></h2><div style="max-width:720px;margin-top:16px" id="faqs"></div></div></section>
+<li>
+<b data-i="s1t"></b>
+<span data-i="s1d"></span>
+</li>
 
-<section class="tint" id="inscription"><div class="w two">
-<div><h2 data-i="n4"></h2><p class="sub" data-i="i_sub"></p>
-<form id="f" novalidate>
-<label><span data-i="fn"></span><input id="fn" autocomplete="name"><span class="err" id="e1"></span></label>
-<label><span data-i="fp"></span><input id="fp" type="tel" inputmode="tel" autocomplete="tel"><span class="err" id="e2"></span></label>
-<label><span data-i="fc"></span><select id="fc"></select></label>
-<button class="btn g" type="submit" data-i="send"></button>
-</form></div>
+<li>
+<b data-i="s2t"></b>
+<span data-i="s2d"></span>
+</li>
+
+<li>
+<b data-i="s3t"></b>
+<span data-i="s3d"></span>
+</li>
+
+<li>
+<b data-i="s4t"></b>
+<span data-i="s4d"></span>
+</li>
+
+</ol>
+
+</div>
+</section>
+
+<section id="faq">
+<div class="w">
+
+<h2 data-i="n3"></h2>
+
+<div style="max-width:720px;margin-top:16px" id="faqs"></div>
+
+</div>
+</section>
+
+<!-- INSCRIPTION : REDIRECTION VERS LA PLATEFORME NATIONALE -->
+
+<section class="tint" id="inscription">
+<div class="w two">
+
+<div>
+
+<h2 data-i="n4"></h2>
+
+<p class="sub" data-i="i_sub"></p>
+
+<a class="btn g"
+href="https://takwin.dz"
+target="_blank"
+rel="noopener"
+data-i="takwinBtn">
+</a>
+
+</div>
+
 <div class="info" id="info"></div>
-</div></section>
+
+</div>
+</section>
+
 </main>
-<footer><div class="w" id="foot"></div></footer>
+
+<footer>
+<div class="w" id="foot"></div>
+</footer>
+
 <a class="wa" id="wa" href="#"></a>
 
 <script>
-/* ===== DONNÉES DU CENTRE / بيانات المركز =====
-   Photos : mettez-les dans le dossier  avec ces noms. Sans photo, un fond neutre s'affiche. */
+
+/* ===== DONNÉES DU CENTRE ===== */
+
 const C={
- name:{fr:"CFPA Karim Saïd – Draâ El Mizan 2",ar:"CFPA كريم سعيد – ذراع الميزان 2"},
- phone:"026 13 50 15", email:"cfpadraaelmizan@gmail.com", fb:"CFPA Draa El Mizan",
- credit:{name:"Zirlex",url:"https://karim-abt-13.github.io/Zirlex/"},
- address:{fr:"Route d'Alger, Draâ El Mizan, Tizi Ouzou",ar:"طريق الجزائر، ذراع الميزان، تيزي وزو"},
- hours:{fr:"",ar:""},
- session:{fr:"Prochaine session : février 2027",ar:"الدفعة القادمة: فيفري 2027"},
- maps:"https://maps.google.com/?q=CFPA+Draa+El+Mizan",mapq:"CFPA Draa El Mizan, Route d'Alger",
- fbUrl:"https://www.facebook.com/search/top?q=CFPA%20Draa%20El%20Mizan",
- news:[{fr:"Réunion de coordination pour étudier le plan de formation de la session de février 2027.",ar:"اجتماع تنسيقي لدراسة مخطط التكوين لدورة فيفري 2027."}],
- img:{logo:"logo.jpg",hero:"hero.jpg",about:"about.jpg",gallery:["g1.jpg","g2.jpg","g3.jpg","g4.jpg"]},
- stats:[["6",{fr:"spécialités",ar:"تخصصات"}],["1 – 24",{fr:"mois de formation",ar:"شهراً مدة التكوين"}],["4",{fr:"pièces au dossier",ar:"وثائق في الملف"}]],
- courses:[
-  {c:"inf",ic:"inf",img:"informatique.jpg",n:{fr:"Technicien en informatique",ar:"تقني في الإعلام الآلي"},d:"24 mois|24 شهراً",l:{fr:"",ar:""}},
-  {c:"tec",img:"electricite.jpg",n:{fr:"Électricité du bâtiment",ar:"كهرباء معمارية"},d:"12 mois|12 شهراً",l:{fr:"",ar:""}},
-  {c:"tec",img:"mecanique.jpg",n:{fr:"Mécanique automobile (véhicules légers)",ar:"ميكانيك السيارات الخفيفة"},d:"24 mois|24 شهراً",l:{fr:"",ar:""}},
-  {c:"srv",ic:"bea",img:"coiffure.jpg",n:{fr:"Coiffure hommes et femmes",ar:"الحلاقة رجال ونساء"},d:"Par apprentissage|بالتمهين",l:{fr:"",ar:""}},
-  {c:"srv",img:"patisserie.jpg",n:{fr:"Pâtisserie traditionnelle",ar:"الحلويات التقليدية"},d:"1 à 6 mois|من 1 إلى 6 أشهر",l:{fr:"Formation courte",ar:"تكوين قصير"}},
-  {c:"tec",ic:"tec",img:"soudure.jpg",n:{fr:"Soudure et menuiserie",ar:"اللحام والنجارة"},d:"Par apprentissage|بالتمهين",l:{fr:"",ar:""}}
- ],
- cats:{all:{fr:"Toutes",ar:"الكل"},inf:{fr:"Informatique",ar:"الإعلام الآلي"},tec:{fr:"Technique",ar:"تقني"},srv:{fr:"Métiers de service",ar:"مهن الخدمات"}},
- dossier:[{fr:"Certificat de scolarité original",ar:"شهادة مدرسية أصلية"},{fr:"4 photos d'identité",ar:"4 صور شمسية"},{fr:"Extrait de naissance",ar:"شهادة الميلاد"},{fr:"2 enveloppes timbrées",ar:"ظرفان بريديان"}],
- faq:[
-  [{fr:"Quels documents faut-il fournir ?",ar:"ما هي الوثائق المطلوبة؟"},{fr:"Un certificat de scolarité original, 4 photos, un extrait de naissance et 2 enveloppes timbrées.",ar:"شهادة مدرسية أصلية، 4 صور شمسية، شهادة الميلاد، وظرفان بريديان."}],
-  [{fr:"Où déposer le dossier ?",ar:"أين يُودَع الملف؟"},{fr:"Au secrétariat du centre CFPA Karim Saïd.",ar:"بأمانة المركز CFPA كريم سعيد."}],
-  [{fr:"Quand ont lieu les inscriptions ?",ar:"متى تكون التسجيلات؟"},{fr:"Une session est prévue en février 2027. Les dates d'inscription sont à confirmer auprès du centre.",ar:"دورة فيفري 2027 مبرمجة. تواريخ التسجيل تُؤكَّد لدى المركز."}],
-  [{fr:"Quel diplôme obtient-on ?",ar:"ما هي الشهادة المحصّل عليها؟"},{fr:"[À préciser selon la spécialité.]",ar:"[تُحدّد حسب التخصص.]"}]
- ]
-};
-const T={
-fr:{n0:"Le centre",n1:"Spécialités",n2:"Comment s'inscrire",n3:"Questions",n4:"Contact et demande",n5:"Galerie",n6:"Dossier d'inscription",n7:"Actualités",nw:"Les dernières nouvelles du centre sont publiées sur sa page Facebook.",fbb:"Voir la page Facebook",h1:"Apprenez un métier à Draâ El Mizan",h1p:"Technicien informatique, électricité, mécanique, coiffure, pâtisserie, soudure : trouvez votre formation et déposez votre dossier.",cta1:"S'inscrire",cta2:"Voir les spécialités",k1:"Formations de 1 à 24 mois",k2:"Cursus par apprentissage",k3:"Dossier d'inscription simple",f_sub:"Choisissez une spécialité pour voir sa durée.",g_sub:"Le centre, les ateliers et les stagiaires.",p_sub:"Quatre étapes, de la première question à la rentrée.",s1t:"Choisissez",s1d:"Repérez la spécialité qui vous convient.",s2t:"Contactez-nous",s2d:"Posez vos questions au centre avant de vous déplacer.",s3t:"Déposez le dossier",s3d:"Au secrétariat du centre, avec les 4 pièces demandées.",s4t:"Commencez",s4d:"Rejoignez la session à la date de la rentrée.",i_sub:"Votre demande s'ouvre dans votre application e-mail, prête à envoyer. Vous pouvez aussi appeler le centre.",fn:"Nom complet",fp:"Téléphone",fc:"Spécialité souhaitée",send:"Envoyer par e-mail",call:"Appeler",e1:"Entrez votre nom.",e2:"Entrez un numéro valide (9 chiffres minimum).",more:"Demander des infos",addr:"Adresse",hrs:"Horaires",tel:"Téléphone",map:"Ouvrir dans Google Maps",rights:"Tous droits réservés.",dep:"Lieu de dépôt : secrétariat du centre CFPA Karim Saïd.",ab_t:"Mot du directeur, M. Jabari Rachid",ab_p:"Nous formons des jeunes qualifiés et nous les accompagnons vers le marché du travail.",a1:"Courte ou longue durée",a1d:"De 1 mois à 24 mois selon la spécialité.",a2:"Formation par apprentissage",a2d:"Plusieurs métiers sont enseignés en apprentissage.",a3:"Dossier simple",a3d:"Quatre pièces suffisent pour s'inscrire.",msg:(n,p,c)=>`Bonjour, je suis ${n} (${p}). Je souhaite m'inscrire à la spécialité : ${c}.`,msgq:c=>`Bonjour, je souhaite des informations sur la spécialité : ${c}.`,gen:"Bonjour, je souhaite des informations."},
-ar:{n0:"المركز",n1:"التخصصات",n2:"كيف تسجّل",n3:"أسئلة",n4:"اتصل بنا",n5:"معرض الصور",n6:"ملف التسجيل",n7:"أخبار المركز",nw:"آخر أخبار المركز تُنشر على صفحته في فيسبوك.",fbb:"زر صفحتنا على فيسبوك",h1:"تعلّم حرفة في ذراع الميزان",h1p:"تقني إعلام آلي، كهرباء، ميكانيك، حلاقة، حلويات، لحام: اختر تخصصك وأودع ملفك.",cta1:"سجّل الآن",cta2:"اكتشف التخصصات",k1:"تكوينات من شهر إلى 24 شهراً",k2:"مسارات بالتمهين",k3:"ملف تسجيل بسيط",f_sub:"اختر تخصصاً لتعرف مدته.",g_sub:"المركز وورشاته ومتكوّنوه.",p_sub:"أربع خطوات من أول سؤال إلى الدخول.",s1t:"اختر",s1d:"حدّد التخصص الذي يناسبك.",s2t:"تواصل معنا",s2d:"اطرح أسئلتك على المركز قبل التنقل.",s3t:"أودع الملف",s3d:"بأمانة المركز مع الوثائق الأربع المطلوبة.",s4t:"ابدأ",s4d:"التحق بالدفعة في تاريخ الدخول.",i_sub:"يفتح طلبك في تطبيق البريد جاهزاً للإرسال. ويمكنك أيضاً الاتصال بالمركز.",fn:"الاسم الكامل",fp:"رقم الهاتف",fc:"التخصص المطلوب",send:"أرسل بالبريد",call:"اتصل",e1:"أدخل اسمك.",e2:"أدخل رقماً صحيحاً (9 أرقام على الأقل).",more:"اطلب معلومات",addr:"العنوان",hrs:"أوقات العمل",tel:"الهاتف",map:"افتح في خرائط جوجل",rights:"جميع الحقوق محفوظة.",dep:"مكان الإيداع: أمانة المركز CFPA كريم سعيد.",ab_t:"كلمة المدير: السيد جباري رشيد",ab_p:"نسعى لتكوين شباب مؤهل ومرافقته نحو سوق الشغل.",a1:"مدة قصيرة أو طويلة",a1d:"من شهر إلى 24 شهراً حسب التخصص.",a2:"تكوين بالتمهين",a2d:"عدة مهن تُدرَّس بنظام التمهين.",a3:"ملف بسيط",a3d:"أربع وثائق تكفي للتسجيل.",msg:(n,p,c)=>`السلام عليكم، أنا ${n} (${p}). أرغب في التسجيل في تخصص: ${c}.`,msgq:c=>`السلام عليكم، أريد معلومات عن تخصص: ${c}.`,gen:"السلام عليكم، أريد معلومات."}
-};
-let L='fr';try{L=localStorage.getItem('lg')||((navigator.language||'').startsWith('ar')?'ar':'fr')}catch(e){}
-let cat='all';
-const $=s=>document.querySelector(s),t=k=>T[L][k];
-const wa=m=>`mailto:${C.email}?subject=${encodeURIComponent(C.name[L])}&body=${encodeURIComponent(m)}`;
-const IC={inf:'<path d="M3 5h18v11H3zM8 20h8M12 16v4"/>',bea:'<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 7.5L20 18M8 16.5L20 6"/>',tec:'<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9z"/>'};
-function ph(el){const d=document.createElement('span'),k=IC[el.dataset.ic];d.className='ph'+(k?' s':'');if(k)d.innerHTML='<svg viewBox="0 0 24 24">'+k+'</svg>';el.replaceWith(d)}
-const pic=(s,alt,ic)=>`<img class="pic" src="${s}" alt="${alt||''}" loading="lazy" data-ic="${ic||''}" onerror="ph(this)">`;
-function render(){
- document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
- document.title=C.name[L];$('.logo i').innerHTML=`<img src="${C.img.logo}" alt="" style="width:100%;height:100%;object-fit:contain" onerror="this.parentNode.textContent='▲'">`;$('#cn').textContent=C.name[L];$('#lang').textContent=L==='ar'?'FR':'عربي';
- document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
- $('#tAd').textContent=C.address[L]+(C.hours[L]?' · '+C.hours[L]:'');$('#tTel').textContent=C.phone;
- $('#hi').innerHTML=pic(C.img.hero,C.name[L])+`<div class="float"><b>${C.session[L]}</b>${t('cta1')}</div>`;
- $('#stats').innerHTML=C.stats.map(s=>`<div><b>${s[0]}</b><span>${s[1][L]}</span></div>`).join('');
- $('#about2').innerHTML=pic(C.img.about,'')+`<div><h2>${t('ab_t')}</h2><p class="sub">${t('ab_p')}</p><div class="feat"><div><b>${t('a1')}</b><span>${t('a1d')}</span></div><div><b>${t('a2')}</b><span>${t('a2d')}</span></div><div><b>${t('a3')}</b><span>${t('a3d')}</span></div></div></div>`;
- $('#chips').innerHTML=Object.keys(C.cats).map(k=>`<button class="chip" data-c="${k}" aria-pressed="${k===cat}">${C.cats[k][L]}</button>`).join('');
- $('#grid').innerHTML=C.courses.filter(x=>cat==='all'||x.c===cat).map(x=>`<article class="card">${pic(x.img,x.n[L],x.ic)}<div class="cb"><h3>${x.n[L]}</h3><div class="meta"><span>${x.d.split('|')[L==='ar'?1:0]}</span>${x.l[L]?`<span>${x.l[L]}</span>`:''}</div><a class="btn sm" target="_blank" rel="noopener" href="${wa(t('msgq')(x.n[L]))}">${t('more')}</a></div></article>`).join('');
- $('#dos').innerHTML=C.dossier.map(x=>`<li>${x[L]}</li>`).join('');$('#dep').textContent=t('dep');$('#gal').innerHTML=C.img.gallery.map(s=>pic(s,C.name[L])).join('');$('#news').innerHTML=C.news.map(n=>`<article class="card"><div class="cb"><p>${n[L]}</p></div></article>`).join('');$('#fbl').href=C.fbUrl;
- $('#fc').innerHTML=C.courses.map(x=>`<option>${x.n[L]}</option>`).join('');
- $('#faqs').innerHTML=C.faq.map(q=>`<details><summary>${q[0][L]}</summary><p>${q[1][L]}</p></details>`).join('');
- $('#info').innerHTML=`<p><b>${t('addr')}</b>${C.address[L]}</p>${C.hours[L]?`<p><b>${t('hrs')}</b>${C.hours[L]}</p>`:''}<p><b>${t('tel')}</b><a href="tel:${C.phone.replace(/\s/g,'')}">${C.phone}</a></p><p><b>Email</b><a href="mailto:${C.email}">${C.email}</a></p><p><b>Facebook</b>${C.fb}</p><a class="btn o sm" target="_blank" rel="noopener" href="${C.maps}">${t('map')}</a><iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(C.mapq)}&output=embed" style="width:100%;height:220px;border:0;border-radius:12px;margin-top:14px"></iframe>`;
- $('#foot').innerHTML=`<span>© ${new Date().getFullYear()} ${C.name[L]}. ${t('rights')}</span><span>by <a href="${C.credit.url}" target="_blank" rel="noopener">${C.credit.name}</a></span>`;
- $('#wa').href='tel:'+C.phone.replace(/\s/g,'');$('#wa').textContent='☎ '+t('call');$('#mcall').href=$('#wa').href;$('#mcall').textContent='☎ '+C.phone;
+
+name:{
+fr:"CFPA Karim Saïd – Draâ El Mizan 2",
+ar:"CFPA كريم سعيد – ذراع الميزان 2"
+},
+
+phone:"026 13 50 15",
+
+email:"cfpadraaelmizan@gmail.com",
+
+fb:"CFPA Draa El Mizan",
+
+credit:{
+name:"Zirlex",
+url:"https://karim-abt-13.github.io/Zirlex/"
+},
+
+address:{
+fr:"Route d'Alger, Draâ El Mizan, Tizi Ouzou",
+ar:"طريق الجزائر، ذراع الميزان، تيزي وزو"
+},
+
+hours:{
+fr:"",
+ar:""
+},
+
+session:{
+fr:"Prochaine session : février 2027",
+ar:"الدفعة القادمة: فيفري 2027"
+},
+
+maps:"https://maps.google.com/?q=CFPA+Draa+El+Mizan",
+
+mapq:"CFPA Draa El Mizan, Route d'Alger",
+
+fbUrl:"https://www.facebook.com/search/top?q=CFPA%20Draa%20El%20Mizan",
+
+news:[
+{
+fr:"Réunion de coordination pour étudier le plan de formation de la session de février 2027.",
+ar:"اجتماع تنسيقي لدراسة مخطط التكوين لدورة فيفري 2027."
 }
-const nv=$('#nv'),bg=$('#bg'),ov=$('#ov');
-function menu(o){nv.classList.toggle('open',o);ov.classList.toggle('show',o);bg.setAttribute('aria-expanded',o)}
-bg.onclick=()=>menu(!nv.classList.contains('open'));
-ov.onclick=()=>menu(false);
-nv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu(false)));
-addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
-addEventListener('resize',()=>{if(innerWidth>=800)menu(false)});
-$('#lang').onclick=()=>{L=L==='ar'?'fr':'ar';try{localStorage.setItem('lg',L)}catch(e){}render()};
-$('#chips').onclick=e=>{const b=e.target.closest('[data-c]');if(b){cat=b.dataset.c;render()}};
-$('#f').onsubmit=e=>{e.preventDefault();
- const n=$('#fn').value.trim(),p=$('#fp').value.replace(/\D/g,'');
- $('#e1').textContent=n?'':t('e1');$('#e2').textContent=p.length>=9?'':t('e2');
- if(n&&p.length>=9)location.href=wa(t('msg')(n,$('#fp').value.trim(),$('#fc').value));
+],
+
+img:{
+logo:"logo.jpg",
+hero:"hero.jpg",
+about:"about.jpg",
+gallery:["g1.jpg","g2.jpg","g3.jpg","g4.jpg"]
+},
+
+stats:[
+["6",{fr:"spécialités",ar:"تخصصات"}],
+["1 – 24",{fr:"mois de formation",ar:"شهراً مدة التكوين"}],
+["4",{fr:"pièces au dossier",ar:"وثائق في الملف"}]
+],
+
+courses:[
+
+{
+c:"inf",
+ic:"inf",
+img:"informatique.jpg",
+n:{
+fr:"Technicien en informatique",
+ar:"تقني في الإعلام الآلي"
+},
+d:"24 mois|24 شهراً",
+l:{fr:"",ar:""}
+},
+
+{
+c:"tec",
+img:"electricite.jpg",
+n:{
+fr:"Électricité du bâtiment",
+ar:"كهرباء معمارية"
+},
+d:"12 mois|12 شهراً",
+l:{fr:"",ar:""}
+},
+
+{
+c:"tec",
+img:"mecanique.jpg",
+n:{
+fr:"Mécanique automobile (véhicules légers)",
+ar:"ميكانيك السيارات الخفيفة"
+},
+d:"24 mois|24 شهراً",
+l:{fr:"",ar:""}
+},
+
+{
+c:"srv",
+ic:"bea",
+img:"coiffure.jpg",
+n:{
+fr:"Coiffure hommes et femmes",
+ar:"الحلاقة رجال ونساء"
+},
+d:"Par apprentissage|بالتمهين",
+l:{fr:"",ar:""}
+},
+
+{
+c:"srv",
+img:"patisserie.jpg",
+n:{
+fr:"Pâtisserie traditionnelle",
+ar:"الحلويات التقليدية"
+},
+d:"1 à 6 mois|من 1 إلى 6 أشهر",
+l:{
+fr:"Formation courte",
+ar:"تكوين قصير"
+}
+},
+
+{
+c:"tec",
+ic:"tec",
+img:"soudure.jpg",
+n:{
+fr:"Soudure et menuiserie",
+ar:"اللحام والنجارة"
+},
+d:"Par apprentissage|بالتمهين",
+l:{fr:"",ar:""}
+}
+
+],
+
+cats:{
+
+all:{
+fr:"Toutes",
+ar:"الكل"
+},
+
+inf:{
+fr:"Informatique",
+ar:"الإعلام الآلي"
+},
+
+tec:{
+fr:"Technique",
+ar:"تقني"
+},
+
+srv:{
+fr:"Métiers de service",
+ar:"مهن الخدمات"
+}
+
+},
+
+dossier:[
+
+{
+fr:"Certificat de scolarité original",
+ar:"شهادة مدرسية أصلية"
+},
+
+{
+fr:"4 photos d'identité",
+ar:"4 صور شمسية"
+},
+
+{
+fr:"Extrait de naissance",
+ar:"شهادة الميلاد"
+},
+
+{
+fr:"2 enveloppes timbrées",
+ar:"ظرفان بريديان"
+}
+
+],
+
+faq:[
+
+[
+{
+fr:"Quels documents faut-il fournir ?",
+ar:"ما هي الوثائق المطلوبة؟"
+},
+{
+fr:"Un certificat de scolarité original, 4 photos, un extrait de naissance et 2 enveloppes timbrées.",
+ar:"شهادة مدرسية أصلية، 4 صور شمسية، شهادة الميلاد، وظرفان بريديان."
+}
+],
+
+[
+{
+fr:"Où déposer le dossier ?",
+ar:"أين يُودَع الملف؟"
+},
+{
+fr:"Au secrétariat du centre CFPA Karim Saïd.",
+ar:"بأمانة المركز CFPA كريم سعيد."
+}
+],
+
+[
+{
+fr:"Quand ont lieu les inscriptions ?",
+ar:"متى تكون التسجيلات؟"
+},
+{
+fr:"Une session est prévue en février 2027. Les dates d'inscription sont à confirmer auprès du centre.",
+ar:"دورة فيفري 2027 مبرمجة. تواريخ التسجيل تُؤكَّد لدى المركز."
+}
+],
+
+[
+{
+fr:"Quel diplôme obtient-on ?",
+ar:"ما هي الشهادة المحصّل عليها؟"
+},
+{
+fr:"[À préciser selon la spécialité.]",
+ar:"[تُحدّد حسب التخصص.]"
+}
+]
+
+]
+
 };
+
+/* ===== TRADUCTIONS ===== */
+
+const T={
+
+fr:{
+
+n0:"Le centre",
+n1:"Spécialités",
+n2:"Comment s'inscrire",
+n3:"Questions",
+n4:"Inscription nationale",
+n5:"Galerie",
+n6:"Dossier d'inscription",
+n7:"Actualités",
+
+nw:"Les dernières nouvelles du centre sont publiées sur sa page Facebook.",
+
+fbb:"Voir la page Facebook",
+
+h1:"Apprenez un métier à Draâ El Mizan",
+
+h1p:"Technicien informatique, électricité, mécanique, coiffure, pâtisserie, soudure : trouvez votre formation et déposez votre dossier.",
+
+cta1:"S'inscrire",
+cta2:"Voir les spécialités",
+
+k1:"Formations de 1 à 24 mois",
+k2:"Cursus par apprentissage",
+k3:"Dossier d'inscription simple",
+
+f_sub:"Choisissez une spécialité pour voir sa durée.",
+
+g_sub:"Le centre, les ateliers et les stagiaires.",
+
+p_sub:"Quatre étapes, de la première question à la rentrée.",
+
+s1t:"Choisissez",
+s1d:"Repérez la spécialité qui vous convient.",
+
+s2t:"Contactez-nous",
+s2d:"Posez vos questions au centre avant de vous déplacer.",
+
+s3t:"Déposez le dossier",
+s3d:"Au secrétariat du centre, avec les 4 pièces demandées.",
+
+s4t:"Commencez",
+s4d:"Rejoignez la session à la date de la rentrée.",
+
+i_sub:"Accédez à la plateforme nationale Takwin pour consulter les offres de formation et effectuer votre préinscription.",
+
+takwinBtn:"Accéder à Takwin",
+
+call:"Appeler",
+
+more:"Demander des infos",
+
+addr:"Adresse",
+hrs:"Horaires",
+tel:"Téléphone",
+map:"Ouvrir dans Google Maps",
+
+rights:"Tous droits réservés.",
+
+dep:"Lieu de dépôt : secrétariat du centre CFPA Karim Saïd.",
+
+ab_t:"Mot du directeur, M. Jabari Rachid",
+
+ab_p:"Nous formons des jeunes qualifiés et nous les accompagnons vers le marché du travail.",
+
+a1:"Courte ou longue durée",
+a1d:"De 1 mois à 24 mois selon la spécialité.",
+
+a2:"Formation par apprentissage",
+a2d:"Plusieurs métiers sont enseignés en apprentissage.",
+
+a3:"Dossier simple",
+a3d:"Quatre pièces suffisent pour s'inscrire.",
+
+msgq:c=>`Bonjour, je souhaite des informations sur la spécialité : ${c}.`
+
+},
+
+ar:{
+
+n0:"المركز",
+n1:"التخصصات",
+n2:"كيف تسجّل",
+n3:"أسئلة",
+n4:"التسجيل الوطني",
+n5:"معرض الصور",
+n6:"ملف التسجيل",
+n7:"أخبار المركز",
+
+nw:"آخر أخبار المركز تُنشر على صفحته في فيسبوك.",
+
+fbb:"زر صفحتنا على فيسبوك",
+
+h1:"تعلّم حرفة في ذراع الميزان",
+
+h1p:"تقني إعلام آلي، كهرباء، ميكانيك، حلاقة، حلويات، لحام: اختر تخصصك وأودع ملفك.",
+
+cta1:"سجّل الآن",
+cta2:"اكتشف التخصصات",
+
+k1:"تكوينات من شهر إلى 24 شهراً",
+k2:"مسارات بالتمهين",
+k3:"ملف تسجيل بسيط",
+
+f_sub:"اختر تخصصاً لتعرف مدته.",
+
+g_sub:"المركز وورشاته ومتكوّنوه.",
+
+p_sub:"أربع خطوات من أول سؤال إلى الدخول.",
+
+s1t:"اختر",
+s1d:"حدّد التخصص الذي يناسبك.",
+
+s2t:"تواصل معنا",
+s2d:"اطرح أسئلتك على المركز قبل التنقل.",
+
+s3t:"أودع الملف",
+s3d:"بأمانة المركز مع الوثائق الأربع المطلوبة.",
+
+s4t:"ابدأ",
+s4d:"التحق بالدفعة في تاريخ الدخول.",
+
+i_sub:"انتقل إلى المنصة الوطنية تكوين للاطلاع على عروض التكوين وإجراء التسجيل الأولي.",
+
+takwinBtn:"التسجيل عبر منصة تكوين",
+
+call:"اتصل",
+
+more:"اطلب معلومات",
+
+addr:"العنوان",
+hrs:"أوقات العمل",
+tel:"الهاتف",
+map:"افتح في خرائط جوجل",
+
+rights:"جميع الحقوق محفوظة.",
+
+dep:"مكان الإيداع: أمانة المركز CFPA كريم سعيد.",
+
+ab_t:"كلمة المدير: السيد جباري رشيد",
+
+ab_p:"نسعى لتكوين شباب مؤهل ومرافقته نحو سوق الشغل.",
+
+a1:"مدة قصيرة أو طويلة",
+a1d:"من شهر إلى 24 شهراً حسب التخصص.",
+
+a2:"تكوين بالتمهين",
+a2d:"عدة مهن تُدرَّس بنظام التمهين.",
+
+a3:"ملف بسيط",
+a3d:"أربع وثائق تكفي للتسجيل.",
+
+msgq:c=>`السلام عليكم، أريد معلومات عن تخصص: ${c}.`
+
+}
+
+};
+
+let L='fr';
+
+try{
+L=localStorage.getItem('lg')||
+((navigator.language||'').startsWith('ar')?'ar':'fr')
+}catch(e){}
+
+let cat='all';
+
+const $=s=>document.querySelector(s);
+
+const t=k=>T[L][k];
+
+const wa=m=>
+`mailto:${C.email}?subject=${encodeURIComponent(C.name[L])}&body=${encodeURIComponent(m)}`;
+
+const IC={
+
+inf:'<path d="M3 5h18v11H3zM8 20h8M12 16v4"/>',
+
+bea:'<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 7.5L20 18M8 16.5L20 6"/>',
+
+tec:'<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9z"/>'
+
+};
+
+function ph(el){
+
+const d=document.createElement('span');
+
+const k=IC[el.dataset.ic];
+
+d.className='ph'+(k?' s':'');
+
+if(k)d.innerHTML='<svg viewBox="0 0 24 24">'+k+'</svg>';
+
+el.replaceWith(d);
+
+}
+
+const pic=(s,alt,ic)=>
+`<img class="pic" src="${s}" alt="${alt||''}" loading="lazy" data-ic="${ic||''}" onerror="ph(this)">`;
+
+/* ===== RENDER ===== */
+
+function render(){
+
+document.documentElement.lang=L;
+
+document.documentElement.dir=L==='ar'?'rtl':'ltr';
+
+document.title=C.name[L];
+
+$('.logo i').innerHTML=
+`<img src="${C.img.logo}" alt="" style="width:100%;height:100%;object-fit:contain" onerror="this.parentNode.textContent='▲'">`;
+
+$('#cn').textContent=C.name[L];
+
+$('#lang').textContent=L==='ar'?'FR':'عربي';
+
+document.querySelectorAll('[data-i]').forEach(e=>{
+e.textContent=t(e.dataset.i);
+});
+
+$('#tAd').textContent=
+C.address[L]+(C.hours[L]?' · '+C.hours[L]:'');
+
+$('#tTel').textContent=C.phone;
+
+$('#hi').innerHTML=
+pic(C.img.hero,C.name[L])+
+`<div class="float"><b>${C.session[L]}</b>${t('cta1')}</div>`;
+
+$('#stats').innerHTML=C.stats.map(s=>
+`<div><b>${s[0]}</b><span>${s[1][L]}</span></div>`
+).join('');
+
+$('#about2').innerHTML=
+pic(C.img.about,'')+
+`<div>
+<h2>${t('ab_t')}</h2>
+<p class="sub">${t('ab_p')}</p>
+<div class="feat">
+
+<div>
+<b>${t('a1')}</b>
+<span>${t('a1d')}</span>
+</div>
+
+<div>
+<b>${t('a2')}</b>
+<span>${t('a2d')}</span>
+</div>
+
+<div>
+<b>${t('a3')}</b>
+<span>${t('a3d')}</span>
+</div>
+
+</div>
+</div>`;
+
+$('#chips').innerHTML=
+Object.keys(C.cats).map(k=>
+`<button class="chip" data-c="${k}" aria-pressed="${k===cat}">${C.cats[k][L]}</button>`
+).join('');
+
+$('#grid').innerHTML=
+C.courses.filter(x=>cat==='all'||x.c===cat).map(x=>
+`<article class="card">
+${pic(x.img,x.n[L],x.ic)}
+<div class="cb">
+<h3>${x.n[L]}</h3>
+<div class="meta">
+<span>${x.d.split('|')[L==='ar'?1:0]}</span>
+${x.l[L]?`<span>${x.l[L]}</span>`:''}
+</div>
+<a class="btn sm" target="_blank" rel="noopener" href="${wa(t('msgq')(x.n[L]))}">${t('more')}</a>
+</div>
+</article>`
+).join('');
+
+$('#dos').innerHTML=
+C.dossier.map(x=>`<li>${x[L]}</li>`).join('');
+
+$('#dep').textContent=t('dep');
+
+$('#gal').innerHTML=
+C.img.gallery.map(s=>pic(s,C.name[L])).join('');
+
+$('#news').innerHTML=
+C.news.map(n=>
+`<article class="card">
+<div class="cb"><p>${n[L]}</p></div>
+</article>`
+).join('');
+
+$('#fbl').href=C.fbUrl;
+
+$('#faqs').innerHTML=
+C.faq.map(q=>
+`<details>
+<summary>${q[0][L]}</summary>
+<p>${q[1][L]}</p>
+</details>`
+).join('');
+
+$('#info').innerHTML=`
+
+<p>
+<b>${t('addr')}</b>
+${C.address[L]}
+</p>
+
+${C.hours[L]?`
+<p>
+<b>${t('hrs')}</b>
+${C.hours[L]}
+</p>`:''}
+
+<p>
+<b>${t('tel')}</b>
+<a href="tel:${C.phone.replace(/\s/g,'')}">${C.phone}</a>
+</p>
+
+<p>
+<b>Email</b>
+<a href="mailto:${C.email}">${C.email}</a>
+</p>
+
+<p>
+<b>Facebook</b>
+${C.fb}
+</p>
+
+<a class="btn o sm"
+target="_blank"
+rel="noopener"
+href="${C.maps}">
+${t('map')}
+</a>
+
+<iframe
+title="Map"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade"
+src="https://www.google.com/maps?q=${encodeURIComponent(C.mapq)}&output=embed"
+style="width:100%;height:220px;border:0;border-radius:12px;margin-top:14px">
+</iframe>
+`;
+
+$('#foot').innerHTML=
+`<span>© ${new Date().getFullYear()} ${C.name[L]}. ${t('rights')}</span>
+<span>by <a href="${C.credit.url}" target="_blank" rel="noopener">${C.credit.name}</a></span>`;
+
+$('#wa').href='tel:'+C.phone.replace(/\s/g,'');
+
+$('#wa').textContent='☎ '+t('call');
+
+$('#mcall').href=$('#wa').href;
+
+$('#mcall').textContent='☎ '+C.phone;
+
+}
+
+/* ===== MENU ===== */
+
+const nv=$('#nv');
+
+const bg=$('#bg');
+
+const ov=$('#ov');
+
+function menu(o){
+
+nv.classList.toggle('open',o);
+
+ov.classList.toggle('show',o);
+
+bg.setAttribute('aria-expanded',o);
+
+}
+
+bg.onclick=()=>menu(!nv.classList.contains('open'));
+
+ov.onclick=()=>menu(false);
+
+nv.querySelectorAll('a').forEach(a=>
+a.addEventListener('click',()=>menu(false))
+);
+
+addEventListener('keydown',e=>{
+if(e.key==='Escape')menu(false)
+});
+
+addEventListener('resize',()=>{
+if(innerWidth>=800)menu(false)
+});
+
+/* ===== LANGUAGE ===== */
+
+$('#lang').onclick=()=>{
+
+L=L==='ar'?'fr':'ar';
+
+try{
+localStorage.setItem('lg',L)
+}catch(e){}
+
 render();
+
+};
+
+/* ===== SPECIALTY FILTER ===== */
+
+$('#chips').onclick=e=>{
+
+const b=e.target.closest('[data-c]');
+
+if(b){
+
+cat=b.dataset.c;
+
+render();
+
+}
+
+};
+
+/* ===== START ===== */
+
+render();
+
 </script>
+
 </body>
 </html>
